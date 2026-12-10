@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thru the Looking Glass · A test of character</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="eyebrow">A TEST OF CHARACTER</p>
+    <h1>Thru the Looking Glass</h1>
+    <nav class="jump-links" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#motivations">The five motivations</a>
+      <a href="#characters">Characters</a>
+      <a href="#quiz">Look into the glass</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview" class="panel">
+      <h2>Overview</h2>
+      <!-- TODO (PLAN.md): the model, faces and mirrors, the limit each face accepts. -->
+    </section>
+
+    <section id="motivations" class="panel">
+      <h2>The five motivations</h2>
+      <div id="pair-cards" class="pair-cards"></div>
+    </section>
+
+    <section id="characters" class="panel">
+      <h2>Characters</h2>
+      <!-- TODO (PLAN.md): list, create, rename, delete, export/import, history. -->
+    </section>
+
+    <section id="quiz" class="panel">
+      <h2>Look into the glass</h2>
+      <!-- TODO (PLAN.md): questions, then results with a gauge per pair. -->
+    </section>
+  </main>
+
+  <footer class="page-footer">Thru the Looking Glass <span id="app-version">v—</span></footer>
+  <script>fetch('VERSION.txt',{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject()).then(v=>{document.getElementById('app-version').textContent='v'+v.trim();}).catch(()=>{});</script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
