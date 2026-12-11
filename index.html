@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Thru the Looking Glass · A test of character</title>
+  <meta name="description" content="Find what drives your tabletop or LitRPG character: five motivations, each with a mirror, and how your character moves between them over time.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cellipse cx=%2216%22 cy=%2216%22 rx=%2211%22 ry=%2214%22 fill=%22%2310151e%22 stroke=%22%2378aaff%22 stroke-width=%223%22/%3E%3Cpath d=%22M16 4v24%22 stroke=%22%23f19886%22 stroke-width=%222%22/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,12 +17,41 @@
       <a href="#characters">Characters</a>
       <a href="#quiz">Look into the glass</a>
     </nav>
+    <p class="preview-note" role="note">
+      <strong>Early preview.</strong> Only four questions are written so far, so
+      results are a first sketch. Control and thrill have no questions of their
+      own yet; their gauges will say "little evidence". Questions marked
+      <em>draft</em> or <em>discussing</em> may change. Your characters are saved
+      in this browser only.
+    </p>
+    <p><a class="cta" href="#quiz">Take the quiz →</a></p>
   </header>
 
   <main>
     <section id="overview" class="panel">
       <h2>Overview</h2>
-      <!-- TODO (PLAN.md): the model, faces and mirrors, the limit each face accepts. -->
+      <p>
+        This page helps you understand what drives a character you play or
+        write. It looks at five motivations. Each has a <strong class="face">face</strong>
+        and a <strong class="mirror">mirror</strong>: the face accepts a limit,
+        and the mirror is where the same drive leads when that limit falls away.
+      </p>
+      <p>
+        A mirror isn't a worse version of its face. A character arrives there
+        through their choices and experiences, and the page explains what leads
+        them there rather than judging it.
+      </p>
+      <p>
+        How harsh a character acts doesn't decide their side. Judge Dredd and
+        Superman are both upholders of good: what matters is who decides what's
+        good, not how hard they enforce it. That's why each side below lists a
+        soft example and a harsh one.
+      </p>
+      <p>
+        Most characters blend two motivations, and characters change. Save a
+        character, take the quiz again as their story moves on, and see where
+        they've drifted.
+      </p>
     </section>
 
     <section id="motivations" class="panel">
@@ -30,12 +61,23 @@
 
     <section id="characters" class="panel">
       <h2>Characters</h2>
-      <!-- TODO (PLAN.md): list, create, rename, delete, export/import, history. -->
+      <form id="new-character" class="row">
+        <label for="new-character-name">New character</label>
+        <input id="new-character-name" maxlength="60" autocomplete="off" placeholder="Their name">
+        <button type="submit">Add</button>
+      </form>
+      <div id="character-list" class="character-list"></div>
+      <div class="row tools">
+        <button type="button" id="export">Export all (JSON)</button>
+        <label class="file-button">Import and add<input type="file" id="import-add" accept="application/json,.json"></label>
+        <label class="file-button">Import and replace<input type="file" id="import-replace" accept="application/json,.json"></label>
+        <span id="import-status" role="status"></span>
+      </div>
     </section>
 
     <section id="quiz" class="panel">
       <h2>Look into the glass</h2>
-      <!-- TODO (PLAN.md): questions, then results with a gauge per pair. -->
+      <div id="quiz-body"></div>
     </section>
   </main>
 

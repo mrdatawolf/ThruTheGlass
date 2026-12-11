@@ -20,3 +20,53 @@ button{cursor:pointer}button:hover{background:#354866}button:disabled{opacity:.3
 .pair-card .limit{font-size:12px;color:var(--muted);margin:0 0 10px}
 .page-footer{margin-top:24px;padding-top:12px;border-top:1px solid var(--border);text-align:center;font-size:11px;letter-spacing:.08em;color:var(--muted)}
 [hidden]{display:none!important}
+
+/* MVP: overview, cards, characters, quiz, gauges. */
+.face{color:var(--face)}.mirror{color:var(--mirror)}
+.preview-note{border:1px solid #5a4a2a;background:#231d12;color:#e8d9b5;border-radius:10px;padding:10px 14px;font-size:14px}
+.pair-card h4{font:400 15px Georgia,serif;margin:12px 0 2px}
+.pair-card .side.face h4{color:var(--face)}.pair-card .side.mirror h4{color:var(--mirror)}
+.pair-card .core-q{margin:0;font-style:italic}
+.beliefs{margin:6px 0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.5}
+.examples{font-size:13px;margin:4px 0 0}
+.tag{display:inline-block;min-width:44px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#aebed7;margin-right:6px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools{margin-top:14px;font-size:14px}
+.file-button{border:1px solid #43516a;border-radius:7px;background:#253247;padding:9px 12px;cursor:pointer}
+.file-button:hover{background:#354866}
+.file-button input{position:absolute;width:1px;height:1px;opacity:0}
+.file-button:focus-within{outline:2px solid #96bcff;outline-offset:3px}
+.character-list{display:grid;gap:14px;margin-top:14px}
+.character-card{border:1px solid var(--border);border-radius:12px;padding:16px;background:#121a25}
+.character-card header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+.character-card h3{font:400 20px Georgia,serif;margin:0}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+button.quiet{background:transparent}
+button.primary{background:#2f5aa8;border-color:#4b78c9}button.primary:hover{background:#3a6bc4}
+.movement h4,.results h4{font:400 15px Georgia,serif;margin:14px 0 4px}
+.movement ul,.history ol{color:var(--muted);font-size:14px;line-height:1.6}
+.history summary{cursor:pointer;color:var(--muted);font-size:14px;margin-top:8px}
+.empty{font-style:italic}
+.gauges{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 20px;margin:12px 0}
+.gauge-labels{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.gauge-track{position:relative;height:10px;border-radius:5px;margin:6px 0 4px;background:linear-gradient(90deg,var(--face),#3a4458 50%,var(--mirror))}
+.gauge-marker{position:absolute;top:-4px;width:4px;height:18px;margin-left:-2px;border-radius:2px;background:#fff;box-shadow:0 0 0 2px #10151e}
+.gauge-note{font-size:12px;margin:0}
+.gauge.low{opacity:.45}
+.question fieldset{border:0;padding:0;margin:0}
+.question legend{font:400 20px Georgia,serif;color:#e6eaf2;line-height:1.4;margin-bottom:12px;padding:0}
+.option{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--border);border-radius:9px;padding:10px 12px;margin:8px 0;cursor:pointer;line-height:1.45}
+.option:hover{background:#1d2735}
+.option:has(input:checked){border-color:#96bcff;background:#1b2840}
+.option input{margin-top:4px}
+.quiz-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.progress{font-size:13px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.status{border:1px solid #5a4a2a;color:#e8d9b5;border-radius:999px;padding:1px 8px;font-size:11px}
+.error{color:#f19886;margin:4px 0}
+.why{color:var(--muted);font-size:14px;line-height:1.5}
+.why-q{display:block;font-size:12px}
+.saved{font-size:13px}
+.offscreen{position:fixed;left:-9999px}
+.cta{display:inline-block;background:#2f5aa8;border:1px solid #4b78c9;color:#fff;text-decoration:none;border-radius:7px;padding:9px 14px}
+.cta:hover{background:#3a6bc4}
+@media (max-width:560px){body{padding:14px}.panel{padding:16px}.question legend{font-size:18px}}

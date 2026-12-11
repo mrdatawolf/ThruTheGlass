@@ -6,8 +6,11 @@ the player answers situational questions as their character to see where the
 character fits, saves several characters, and retakes the test as a
 character changes.
 
+**Try the early preview:** https://mrdatawolf.github.io/ThruTheGlass/
+
 Work in progress: see [PLAN.md](PLAN.md) for status and [SPEC.md](SPEC.md)
-for the design.
+for the design. Characters are saved in your browser only; use Export to
+keep a copy.
 
 ## Getting started
 
